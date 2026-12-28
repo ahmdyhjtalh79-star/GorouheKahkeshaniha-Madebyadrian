@@ -4,9 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>گروه کهکشانی‌ها | صنایع دستی اصفهان</title>
-    <!-- فونت وزیرمتن برای متن‌ها -->
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
-    <!-- فونت نستعلیق/خوش‌خط ایران نستعلیق برای عنوان حماسی -->
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/iran-nastaliq@v1.0.0/dist/font-face.css" rel="stylesheet" type="text/css" />
     <style>
         body {
@@ -75,11 +73,11 @@
             font-weight: bold;
         }
 
-        /* بخش عنوان حماسی و خوش‌خط */
+        /* عنوان حماسی و خوش‌خط بالای متن */
         .epic-hero {
             text-align: center;
-            padding: 35px 20px;
-            margin: 20px 0 35px 0;
+            padding: 30px 20px;
+            margin: 10px 0 30px 0;
             background: linear-gradient(135deg, rgba(21, 101, 192, 0.08), rgba(212, 175, 55, 0.15));
             border-top: 3px solid #d4af37;
             border-bottom: 3px solid #d4af37;
@@ -89,20 +87,18 @@
 
         .epic-title {
             font-family: 'IranNastaliq', 'Vazirmatn', serif;
-            font-size: 3.5rem;
+            font-size: 3.2rem;
             color: #8e0000;
             text-shadow: 2px 2px 0px #d4af37, 4px 4px 12px rgba(0,0,0,0.25);
             margin: 10px 0;
             line-height: 1.5;
-            letter-spacing: 1px;
         }
 
         .epic-subtitle {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             color: #0d47a1;
             font-weight: bold;
-            margin-top: 10px;
-            letter-spacing: 0.5px;
+            margin-top: 5px;
         }
 
         .epic-divider {
@@ -112,29 +108,39 @@
             margin: 15px auto;
         }
 
-        /* بخش اطلاعات صنایع و کشاورزی */
+        /* متن اصلی درس */
+        .content {
+            text-align: justify;
+            font-size: 1.15rem;
+            color: #222;
+            text-indent: 2em;
+        }
+
+        .content p { margin-bottom: 18px; }
+
+        /* بخش اضافه شده (صنایع و کشاورزی) */
         .extra-section {
-            margin-top: 20px;
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 2px solid #d4af37;
         }
 
         .extra-section h3 {
             color: #1565c0;
-            font-size: 1.4rem;
+            font-size: 1.3rem;
             margin-bottom: 15px;
-            border-right: 5px solid #d4af37;
-            padding-right: 12px;
-            font-weight: bold;
+            border-right: 4px solid #d4af37;
+            padding-right: 10px;
         }
 
         .extra-text {
             font-size: 1.15rem;
             text-align: justify;
-            background-color: rgba(248, 249, 250, 0.9);
-            padding: 20px;
-            border-radius: 10px;
-            margin-bottom: 30px;
-            line-height: 2;
-            border: 1px solid #e0e0e0;
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            line-height: 1.9;
         }
 
         .gallery {
@@ -149,16 +155,13 @@
             border: 1px solid #ddd;
             border-radius: 10px;
             overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
             display: flex;
             flex-direction: column;
         }
 
-        .gallery-item:hover {
-            transform: scale(1.03);
-            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
-        }
+        .gallery-item:hover { transform: scale(1.02); }
 
         .gallery-item img {
             width: 100%;
@@ -167,17 +170,17 @@
         }
 
         .gallery-caption {
-            padding: 12px;
+            padding: 10px;
             text-align: center;
-            font-size: 1rem;
+            font-size: 0.95rem;
             font-weight: bold;
-            color: #333;
+            color: #444;
             background-color: #fafafa;
             flex-grow: 1;
         }
 
         .lines { margin-top: 40px; }
-        .line { border-bottom: 1px solid #aaa; height: 30px; margin-bottom: 10px; }
+        .line { border-bottom: 1px solid #999; height: 30px; margin-bottom: 10px; }
     </style>
 </head>
 <body>
@@ -195,7 +198,7 @@
             </div>
         </div>
 
-        <!-- عنوان خوش‌خط و حماسی جایگزین متن قبلی -->
+        <!-- عنوان خوش‌خط و حماسی -->
         <div class="epic-hero">
             <div class="epic-subtitle">✨ میراث کهن و هنر جاودان ایران زمین ✨</div>
             <div class="epic-title">صنایع دستی اصفهان</div>
@@ -203,7 +206,23 @@
             <div class="epic-subtitle">نصف جهان، گنجینه هنر و اصالت</div>
         </div>
 
-        <!-- بخش صنایع و کشاورزی -->
+        <!-- متن اصلی درس (دست‌نخورده) -->
+        <div class="content">
+            <p>
+                صنایع دستی اصفهان، میراثی بس کهن و هنرمندانه از دوران باستان تاکنون هستند و در هر شهر و دیار کهن‌سال از روزگاران گذشته، صنایع دستی به عنوان پدیده‌ای تمام عیار در عرصه هنر و فعالیت بوده است. در ایران باستان، هنر در همه جا وجود داشته و در دوران اسلامی نیز شاهد شکوفایی و گستردگی آن هستیم. امروزه نیز هنر و صنایع دستی در جای جای ایران مورد استفاده قرار می‌گیرند و به عنوان یکی از مهم‌ترین عوامل سازنده فرهنگی شناخته می‌شوند. به همین دلیل است که امروزه با نگاه به صنایع دستی هر قوم و قبیله‌ای می‌توان دریافت که این قوم در چه زمینه‌هایی از هنر و صنعتگری توانا بوده است.
+            </p>
+            <p>
+                صنایع دستی اصفهان در طول قرن‌های متمادی به عنوان یکی از مهم‌ترین هنرهای بومی و سنتی این خطه به شمار می‌رود و از این رو اگر به صنایع دستی این دیار بنگریم، می‌توانیم سخنی به گزاف نگفته باشیم و بگوییم که از ویژگی‌ها و روحیات مردمان این مرز و بوم به خوبی آگاه شده و به راحتی می‌توانیم با فرهنگ و آداب و رسوم آنان آشنا شویم.
+            </p>
+            <p>
+                هنر و صنایع دستی از دیرباز تاکنون در زندگی مردم نقش مهمی داشته و همواره موجب زیبایی و جلوه‌گری محیط زندگی آنان بوده است. در واقع می‌توان گفت که صنایع دستی نه تنها در زندگی روزمره مردم نقش داشته، بلکه به عنوان یک هنر اصیل و ارزشمند در عرصه‌های فرهنگی و اجتماعی نیز حضور داشته است.
+            </p>
+            <p>
+                بنابراین، صنایع دستی اصفهان نه تنها یک یادگار از گذشته‌های دور است، بلکه نشان‌دهنده هویت و اصالت مردمان این سرزمین است و باید با نگاهی نو و درخور شأن به آن نگریست تا این هنر اصیل و ارزشمند برای نسل‌های آینده نیز باقی بماند و همچنان درخشش خود را حفظ کند.
+            </p>
+        </div>
+
+        <!-- بخش اضافه شده (صنایع و کشاورزی) -->
         <div class="extra-section">
             <h3>صنایع و کشاورزی اصفهان</h3>
             <div class="extra-text">
