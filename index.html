@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درس هفتم: درس آزاد (فرهنگ بومی ۱)</title>
+    <style>
+        body {
+            font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.9;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .page-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 2px solid #e0e0e0;
+        }
+
+        /* بخش سربرگ */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px dashed #ccc;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .lesson-title {
+            text-align: right;
+        }
+
+        .lesson-title .small {
+            font-size: 1.1rem;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .lesson-title .main-title {
+            font-size: 2.2rem;
+            color: #b71c1c;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .lesson-title .subtitle {
+            font-size: 1rem;
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        .authors-box {
+            border: 2px solid #1565c0;
+            border-radius: 15px;
+            padding: 10px 20px;
+            background-color: #e3f2fd;
+            font-size: 0.9rem;
+            color: #0d47a1;
+            max-width: 45%;
+            text-align: center;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+        }
+
+        /* عنوان متن */
+        .text-title {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 20px;
+            text-decoration: underline;
+            text-decoration-color: #aaa;
+            text-underline-offset: 8px;
+        }
+
+        /* متن اصلی درس */
+        .content {
+            text-align: justify;
+            font-size: 1.15rem;
+            color: #222;
+            text-indent: 2em;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+        }
+
+        /* بخش اضافه شده (صنایع و کشاورزی) */
+        .extra-section {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 2px solid #e0e0e0;
+        }
+
+        .extra-section h3 {
+            color: #1565c0;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            border-right: 4px solid #1565c0;
+            padding-right: 10px;
+        }
+
+        .extra-text {
+            font-size: 1.15rem;
+            text-align: justify;
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            line-height: 1.9;
+        }
+
+        /* گالری تصاویر */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .gallery-item {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .gallery-caption {
+            padding: 10px;
+            text-align: center;
+            font-size: 0.95rem;
+            font-weight: bold;
+            color: #444;
+            background-color: #fafafa;
+            flex-grow: 1;
+        }
+
+        /* خطوط انتهای صفحه */
+        .lines {
+            margin-top: 40px;
+        }
+
+        .line {
+            border-bottom: 1px solid #999;
+            height: 30px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <!-- سربرگ صفحه -->
+        <div class="header">
+            <div class="lesson-title">
+                <div class="small">درس هفتم</div>
+                <div class="main-title">درس آزاد</div>
+                <div class="subtitle">(فرهنگ بومی ۱)</div>
+            </div>
+            <div class="authors-box">
+                نویسنده‌ها: ارسلان و کیان و آترین و ابوالفضل و میرمعلی و امیرعباس
+            </div>
+        </div>
+
+        <!-- عنوان -->
+        <div class="text-title">صنایع دستی اصفهان</div>
+
+        <!-- متن اصلی درس (دست‌نخورده) -->
+        <div class="content">
+            <p>
+                صنایع دستی اصفهان، میراثی بس کهن و هنرمندانه از دوران باستان تاکنون هستند و در هر شهر و دیار کهن‌سال از روزگاران گذشته، صنایع دستی به عنوان پدیده‌ای تمام عیار در عرصه هنر و فعالیت بوده است. در ایران باستان، هنر در همه جا وجود داشته و در دوران اسلامی نیز شاهد شکوفایی و گستردگی آن هستیم. امروزه نیز هنر و صنایع دستی در جای جای ایران مورد استفاده قرار می‌گیرند و به عنوان یکی از مهم‌ترین عوامل سازنده فرهنگی شناخته می‌شوند. به همین دلیل است که امروزه با نگاه به صنایع دستی هر قوم و قبیله‌ای می‌توان دریافت که این قوم در چه زمینه‌هایی از هنر و صنعتگری توانا بوده است.
+            </p>
+            <p>
+                صنایع دستی اصفهان در طول قرن‌های متمادی به عنوان یکی از مهم‌ترین هنرهای بومی و سنتی این خطه به شمار می‌رود و از این رو اگر به صنایع دستی این دیار بنگریم، می‌توانیم سخنی به گزاف نگفته باشیم و بگوییم که از ویژگی‌ها و روحیات مردمان این مرز و بوم به خوبی آگاه شده و به راحتی می‌توانیم با فرهنگ و آداب و رسوم آنان آشنا شویم.
+            </p>
+            <p>
+                هنر و صنایع دستی از دیرباز تاکنون در زندگی مردم نقش مهمی داشته و همواره موجب زیبایی و جلوه‌گری محیط زندگی آنان بوده است. در واقع می‌توان گفت که صنایع دستی نه تنها در زندگی روزمره مردم نقش داشته، بلکه به عنوان یک هنر اصیل و ارزشمند در عرصه‌های فرهنگی و اجتماعی نیز حضور داشته است.
+            </p>
+            <p>
+                بنابراین، صنایع دستی اصفهان نه تنها یک یادگار از گذشته‌های دور است، بلکه نشان‌دهنده هویت و اصالت مردمان این سرزمین است و باید با نگاهی نو و درخور شأن به آن نگریست تا این هنر اصیل و ارزشمند برای نسل‌های آینده نیز باقی بماند و همچنان درخشش خود را حفظ کند.
+            </p>
+        </div>
+
+        <!-- بخش اضافه شده طبق درخواست شما -->
+        <div class="extra-section">
+            <h3>صنایع و کشاورزی اصفهان</h3>
+            <div class="extra-text">
+                اصفهان صنایع زیادی دارد مثل: ظروف قلم‌کار، خاتم‌کاری، میناکاری. و از کشاورزی اصفهان که صادرات خوبی دارند مثل: انارهای شهرضا، سیب‌زمینی‌های فریدن، بادمجان‌های فلاورجان.
+            </div>
+
+            <div class="gallery">
+                <!-- تصویر ۱: قلمکار -->
+                <div class="gallery-item">
+                    <img src="galamkar.jpg" alt="ظروف قلم‌کار">
+                    <div class="gallery-caption">ظروف قلم‌کار</div>
+                </div>
+
+                <!-- تصویر ۲: خاتم‌کاری -->
+                <div class="gallery-item">
+                    <img src="khatam.jpg" alt="خاتم‌کاری">
+                    <div class="gallery-caption">خاتم‌کاری</div>
+                </div>
+
+                <!-- تصویر ۴: میناکاری -->
+                <div class="gallery-item">
+                    <img src="minakari.jpg" alt="میناکاری">
+                    <div class="gallery-caption">میناکاری</div>
+                </div>
+
+                <!-- تصویر ۳: سیب‌زمینی فریدن -->
+                <div class="gallery-item">
+                    <img src="potato.jpg" alt="سیب‌زمینی‌های فریدن">
+                    <div class="gallery-caption">سیب‌زمینی‌های فریدن</div>
+                </div>
+
+                <!-- تصویر ۵: انار شهرضا و بادمجان فلاورجان -->
+                <div class="gallery-item">
+                    <img src="fruits.jpg" alt="انار شهرضا و بادمجان فلاورجان">
+                    <div class="gallery-caption">انار شهرضا و بادمجان فلاورجان</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- خطوط انتهای صفحه -->
+        <div class="lines">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </div>
+
+</body>
+</html>
